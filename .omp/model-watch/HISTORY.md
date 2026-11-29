@@ -446,3 +446,12 @@
 - Cognition SWE-2.1 follow-up coverage only (https://thenewstack.io/cognition-swe21-coding-model/, https://www.unite.ai/cognition-releases-swe-2-1-with-major-coding-and-cybersecurity-gains/): Cognition's own table has Terminal-Bench 4.1 SWE-2.1 50.0, Kimi K3.1 59.7, Opus 5.5 65.8. Nothing new.
 - No new DeepSWE 1.1, Terminal-Bench 4.1 or SWE-bench re-scores found. The llm-stats DeepSWE 1.1 page snippet looks stale compared with the 11-23 entry (https://llm-stats.com/benchmarks/deepswe-1.1).
 - No candidate available in omp is clearly stronger than current modelRoles.
+
+## 2026-11-29
+**Part 1**: no change. pi-catalog 19.3.0 (new minor version; `models.json` now uses a node-based format, so ids were taken from its node strings plus the `.kdl` rules). All roles are already the newest in their family (fable-5-2, opus-5-5, sonnet-5-5, gpt-6.2-astra, gpt-6.2-sol, gpt-6-luna). No new same-family anthropic/openai-codex ids (no `gpt-6.3-*`, `gpt-7*` or newer claude ids; mythos-5-2, haiku-5-5, gpt-6.1-terra are other families; `-wm` / `-fast` / `-healthcare` / effort suffixes / `gpt-daybreak-*-latest` skipped). No new OpenAI/Anthropic model announcements found.
+
+**Part 2** (report only; aggregator figures, unverified):
+- No new frontier coding-model releases found for Nov 28–29 from any vendor. xAI's Grok 4.8 rollout has slipped again; Grok 4.7 (Sep 21) is still the newest (https://local-ai-zone.github.io/blog/November_2026_AI_Model_Updates.html).
+- One roundup lists "DeepSeekMath-V2" (Nov 27, Apache 2.0, built on V3.2-Exp-Base), but another November review says DeepSeek shipped no new model. Treat it as unconfirmed and likely a mix-up with an older release. It is math-focused and has no coding-benchmark scores (https://llm-stats.com/llm-updates, https://local-ai-zone.github.io/blog/November_2026_AI_Model_Updates.html).
+- Terminal-Bench 4.1 top is unchanged since the Nov 10 snapshot: Opus 5.5 and Sonnet 5.5 lead among single models (https://www.benchlm.ai/benchmarks/terminal-bench-2). No new DeepSWE 1.1 or SWE-bench re-scores found.
+- No candidate available in omp is clearly stronger than current modelRoles.
