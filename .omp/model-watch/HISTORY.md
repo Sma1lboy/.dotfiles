@@ -455,3 +455,12 @@
 - One roundup lists "DeepSeekMath-V2" (Nov 27, Apache 2.0, built on V3.2-Exp-Base), but another November review says DeepSeek shipped no new model. Treat it as unconfirmed and likely a mix-up with an older release. It is math-focused and has no coding-benchmark scores (https://llm-stats.com/llm-updates, https://local-ai-zone.github.io/blog/November_2026_AI_Model_Updates.html).
 - Terminal-Bench 4.1 top is unchanged since the Nov 10 snapshot: Opus 5.5 and Sonnet 5.5 lead among single models (https://www.benchlm.ai/benchmarks/terminal-bench-2). No new DeepSWE 1.1 or SWE-bench re-scores found.
 - No candidate available in omp is clearly stronger than current modelRoles.
+
+## 2026-11-30
+**Part 1**: no change. pi-catalog 19.4.0 (new minor version). All roles are already the newest in their family (fable-5-2, opus-5-5, sonnet-5-5, gpt-6.2-astra, gpt-6.2-sol, gpt-6-luna). No new same-family anthropic/openai-codex ids (no `gpt-6.3-*`, `gpt-7*` or newer claude ids; mythos-5-2, haiku-5-5, gpt-6.1-terra are other families; `-wm` / `-pro` / `-fast` / `-healthcare` / effort suffixes skipped). No new OpenAI/Anthropic model announcements found for late November.
+
+**Part 2** (report only; vendor/secondary figures, unverified):
+- Not logged before (Nov 26): Sber open-sourced GigaChat 4 (708B-A41B, MIT, 1M context). Vendor-reported SWE-bench Verified 80.89 and Terminal-Bench 2.0 71.26 (https://ashutoshai.com/ai-compass/2026/11/27/). TB 2.0 is an old version, not comparable with TB 4.1. The model is not in pi-catalog.
+- No new coding-model releases found for Nov 29–30 from any vendor.
+- Terminal-Bench 4.1 is unchanged since the Nov 10 snapshot: Opus 5.5 65.76%, Sonnet 5.5 63.94%, GPT-6.1 Sol 60.91% (https://www.benchlm.ai/benchmarks/terminal-bench-2). No new DeepSWE 1.1 or SWE-bench re-scores found. The aggregators still disagree with each other on DeepSWE 1.1 (https://llm-stats.com/benchmarks/deepswe-1.1, https://www.developersdigest.tech/benchmarks/deepswe).
+- No candidate available in omp is clearly stronger than current modelRoles.
