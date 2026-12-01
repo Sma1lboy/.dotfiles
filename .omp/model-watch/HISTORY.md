@@ -464,3 +464,12 @@
 - No new coding-model releases found for Nov 29–30 from any vendor.
 - Terminal-Bench 4.1 is unchanged since the Nov 10 snapshot: Opus 5.5 65.76%, Sonnet 5.5 63.94%, GPT-6.1 Sol 60.91% (https://www.benchlm.ai/benchmarks/terminal-bench-2). No new DeepSWE 1.1 or SWE-bench re-scores found. The aggregators still disagree with each other on DeepSWE 1.1 (https://llm-stats.com/benchmarks/deepswe-1.1, https://www.developersdigest.tech/benchmarks/deepswe).
 - No candidate available in omp is clearly stronger than current modelRoles.
+
+## 2026-12-01
+**Part 1**: no change. pi-catalog is still 19.4.0, the same as yesterday. All roles are already the newest in their family (fable-5-2, opus-5-5, sonnet-5-5, gpt-6.2-astra, gpt-6.2-sol, gpt-6-luna). No new same-family anthropic/openai-codex ids (no `gpt-6.3-*`, `gpt-7*` or newer claude ids; mythos-5-2, haiku-5-5, gpt-6.1-terra are other families; `-wm` / `-pro` / `-fast` / `-batch` / effort suffixes skipped). No new OpenAI/Anthropic model announcements found for Nov 30 – Dec 1.
+
+**Part 2** (report only; vendor/secondary figures, unverified):
+- Not logged before: Reflection AI Beam (501B-A23B MoE, Apache 2.0, announced in October). Its technical report is now on arXiv (https://arxiv.org/pdf/2611.26358). Secondary sources give SWE-bench Verified 80.9–81.6 and SWE-bench Pro 66.1. The launch table's 77.2 is on a "v2-Hard" variant, so it is not comparable (https://benchmarklist.com/models/reflection-beam-1.0-501b-a23b/, https://techcrunch.com/2026/10/05/reflection-debuts-beam-a-open-weight-ai-model-to-rival-chinese-models-at-lower-compute-cost/). By Reflection's own figures it trails Kimi K3. pi-catalog has it as `reflection/beam` via third-party gateways. It is not a candidate.
+- No new coding-model releases found for Nov 30 – Dec 1 from any vendor.
+- Terminal-Bench 4.1 has no entries newer than the Nov 10 snapshot: Opus 5.5 65.76%, Sonnet 5.5 63.94%, GPT-6.1 Sol 60.91% (https://www.benchlm.ai/benchmarks/terminal-bench-2). No new DeepSWE 1.1 or SWE-bench re-scores found.
+- No candidate available in omp is clearly stronger than current modelRoles.
