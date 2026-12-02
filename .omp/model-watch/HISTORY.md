@@ -473,3 +473,12 @@
 - No new coding-model releases found for Nov 30 – Dec 1 from any vendor.
 - Terminal-Bench 4.1 has no entries newer than the Nov 10 snapshot: Opus 5.5 65.76%, Sonnet 5.5 63.94%, GPT-6.1 Sol 60.91% (https://www.benchlm.ai/benchmarks/terminal-bench-2). No new DeepSWE 1.1 or SWE-bench re-scores found.
 - No candidate available in omp is clearly stronger than current modelRoles.
+
+## 2026-12-02
+**Part 1**: no change. pi-catalog 19.4.1 (patch version). All roles are already the newest in their family (fable-5-2, opus-5-5, sonnet-5-5, gpt-6.2-astra, gpt-6.2-sol, gpt-6-luna). No new same-family anthropic/openai-codex ids (no `gpt-6.3-*`, `gpt-7*` or newer claude ids; mythos-5-2, haiku-5-5, gpt-6.1-terra are other families; `-wm` / `-pro` / `-fast` / `-healthcare` / effort suffixes skipped). No new OpenAI/Anthropic model announcements found for Dec 1–2.
+
+**Part 2** (report only; vendor-reported figures, unverified):
+- New (Dec 1, re:Invent): Amazon Ergo is Amazon's first open-weight model, licensed under the Amazon Ergo Open-Weights License. It is a 1.1T-A55B MoE with 1M context and is text-only. It is on Bedrock and SageMaker at $1/$3 per M tokens, and the weights are on Hugging Face. Amazon reports Terminal-Bench **4.0** 46.2%, Terminal-Bench Science 0.1 21.3%, DeepSWE (version unstated) 74.2% pass@1, FrontierSWE v2 31.5 (top among open-weights models), AutomationBench-AA 70.0 and GDPval-AA 86.2 (https://dataconomy.com/2026/12/02/amazon-launches-open-weights-ergo-ai-model/, https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/, https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html). TB 4.0 is not comparable to TB 4.1, but even so it is far behind Opus 5.5's 65.8% on 4.1. The DeepSWE version is unstated, so not comparable. Ergo is not in pi-catalog 19.4.1. Not a candidate.
+- No other new coding-model releases found for Dec 1–2 (Google, xAI, Moonshot, Zhipu, DeepSeek, Qwen).
+- Terminal-Bench 4.1 has no entries newer than the Nov 10 snapshot: Opus 5.5 65.76%, Sonnet 5.5 63.94%, GPT-6.1 Sol 60.91% (https://www.benchlm.ai/benchmarks/terminal-bench-2, https://snorkel.ai/leaderboard/terminal-bench/). No new DeepSWE 1.1 or SWE-bench re-scores found.
+- No candidate available in omp is clearly stronger than current modelRoles.
