@@ -482,3 +482,12 @@
 - No other new coding-model releases found for Dec 1–2 (Google, xAI, Moonshot, Zhipu, DeepSeek, Qwen).
 - Terminal-Bench 4.1 has no entries newer than the Nov 10 snapshot: Opus 5.5 65.76%, Sonnet 5.5 63.94%, GPT-6.1 Sol 60.91% (https://www.benchlm.ai/benchmarks/terminal-bench-2, https://snorkel.ai/leaderboard/terminal-bench/). No new DeepSWE 1.1 or SWE-bench re-scores found.
 - No candidate available in omp is clearly stronger than current modelRoles.
+
+## 2026-12-03
+**Part 1**: no change. pi-catalog 19.4.2 (patch version). All roles are already the newest in their family (fable-5-2, opus-5-5, sonnet-5-5, gpt-6.2-astra, gpt-6.2-sol, gpt-6-luna). No new same-family anthropic/openai-codex ids (no `gpt-6.3-*`, `gpt-7*` or newer claude ids; mythos-5-2, haiku-5-5, gpt-6.1-terra are other families; `-wm` / `-pro` / `-fast` / `-healthcare` / `-batch` / effort suffixes skipped). No new OpenAI/Anthropic model announcements found for Dec 2–3.
+
+**Part 2** (report only; vendor/secondary figures, unverified):
+- New (Dec 3): MiniMax M4, open weights, 2.74T-A66B MoE, 1M context. Vals AI: Terminal-Bench **4.0** 44.95% (#19 of 72), and it uses about 2.6x as many tokens as Fable 5.2. On the Vals Index it is the #1 open-weight model, 0.8 pts above Kimi K3.1 Pro (https://www.vals.ai/models/minimax_MiniMax-M4, https://x.com/ValsAI/status/2128508889452916998). One blog lists Terminal-Bench **4.1** 56.6, versus Kimi K3.1 Pro 68.2, and SWE-Marathon v1.2 44.0, versus Fable 5.2 73.3 (https://cellcog.ai/blog/minimax-m4/). Neither the TB 4.1 figure nor any SWE-bench Pro score is confirmed by MiniMax. pi-catalog 19.4.2 has `minimax/minimax-m4` through gateways. It trails Opus 5.5 (TB 4.1 65.8%), so it is not a candidate.
+- Amazon Ergo follow-up coverage: one outlet headlines it as topping Opus 5.5 and GPT-6 Astra on DeepSWE, using Amazon's 74.2% with the version unstated (https://xenospectrum.com/en/amazon-ergo-coding-benchmarks/). The comparison is vendor-run and not version-matched. Ergo is still not in pi-catalog.
+- Terminal-Bench 4.1: Snorkel still has Opus 5.5 on top among single models at 65.76% (https://snorkel.ai/leaderboard/terminal-bench/). Copilot Fusion Max at 71.2% is multi-model orchestration and was already logged (https://capitalandcompute.net/blog/terminal-bench-4-1/). No new DeepSWE 1.1 or SWE-bench re-scores found.
+- No candidate available in omp is clearly stronger than current modelRoles.
