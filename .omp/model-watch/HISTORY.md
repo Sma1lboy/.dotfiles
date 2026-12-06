@@ -510,3 +510,13 @@
 - MiniMax M4 follow-up: early evaluations say it is strong on finance/design but trails top closed models on coding/agent benchmarks; Code Arena WebDev 1,731, top among open models (https://cryptobriefing.com/minimax-m4-ai-model-benchmarks-launch/).
 - Terminal-Bench 4.1: no entries newer than the Nov 10 snapshot; Snorkel still reports a 12.1%–65.8% range with Opus 5.5 on top among single models (https://snorkel.ai/blog/terminal-bench-4-1-hardens-the-verifiers-behind-the-scores/, https://snorkel.ai/leaderboard/terminal-bench/). No new DeepSWE 1.1 or SWE-bench re-scores found.
 - No candidate available in omp is clearly stronger than current modelRoles.
+
+## 2026-12-06
+**Part 1**: no change. pi-catalog 19.4.6 (patch version). All roles are already the newest in their family (fable-5-2, opus-5-5, sonnet-5-5, gpt-6.2-astra, gpt-6.2-sol, gpt-6-luna). No new same-family anthropic/openai-codex ids (no `gpt-6.3-*`, `gpt-7*` or newer claude ids; mythos-5-2, haiku-5-5, gpt-6.1-terra are other families; `-wm` / `-pro` / `-fast` / `-healthcare` / `-batch` / effort suffixes skipped). No new OpenAI/Anthropic model announcements found for Dec 5–6.
+
+**Part 2** (report only; vendor/secondary figures, unverified):
+- Not logged before (Dec 2): Recursive Flint 1.1, open weights (Apache 2.0), 39.8B-A2.5B MoE coding-agent model that runs on a laptop. Recursive reports SWE-bench Verified 76.6 (Flint 1.0: 74.2) and SWE-bench Pro **v2** 91.5 (1.0: 89.7), using mini-swe-agent; Terminal-Bench run on Terminus 2 (https://ollama.com/library/flint-1.1, https://www.mindstudio.ai/blog/flint-1-1-coding-agent-model, https://tech-insider.org/flint-ai-coding-model-swe-bench-2026/). The Pro v2 figure is vendor-only and not comparable to other SWE-bench Pro versions. pi-catalog 19.4.6 has Flint 1.1 through gateways (`recursive/flint-*`). Small-model class, not a candidate.
+- MiniMax M4 follow-up: one app-build suite ranks it #3 of 21 (37.1/60), but a tracker says it trails top closed models by 25+ pts on long-horizon coding (https://everybench.iantrider.com/new/).
+- No other new coding-model releases found for Dec 5–6 (Google, xAI, Moonshot, Zhipu, DeepSeek, Qwen). Ai2 MolmoWeb 2 (visual web agents, 4B/9B/27B) is listed for December (https://www.nocode.mba/ai-release-tracker/2026/12); no comparable agentic scores.
+- Terminal-Bench 4.1: no entries newer than the Nov 10 snapshot; Opus 5.5 65.76% still tops single models (https://www.benchlm.ai/benchmarks/terminal-bench-2, https://snorkel.ai/leaderboard/terminal-bench/). No new DeepSWE 1.1 or SWE-bench re-scores found.
+- No candidate available in omp is clearly stronger than current modelRoles.
