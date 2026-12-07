@@ -520,3 +520,12 @@
 - No other new coding-model releases found for Dec 5–6 (Google, xAI, Moonshot, Zhipu, DeepSeek, Qwen). Ai2 MolmoWeb 2 (visual web agents, 4B/9B/27B) is listed for December (https://www.nocode.mba/ai-release-tracker/2026/12); no comparable agentic scores.
 - Terminal-Bench 4.1: no entries newer than the Nov 10 snapshot; Opus 5.5 65.76% still tops single models (https://www.benchlm.ai/benchmarks/terminal-bench-2, https://snorkel.ai/leaderboard/terminal-bench/). No new DeepSWE 1.1 or SWE-bench re-scores found.
 - No candidate available in omp is clearly stronger than current modelRoles.
+
+## 2026-12-07
+**Part 1**: no change. pi-catalog 19.4.8 (patch version). All roles are already the newest in their family (fable-5-2, opus-5-5, sonnet-5-5, gpt-6.2-astra, gpt-6.2-sol, gpt-6-luna). No new same-family anthropic/openai-codex ids (no `gpt-6.3-*`, `gpt-7*` or newer claude ids anywhere in the package; mythos-5-2, haiku-5-5, gpt-6.1-terra are other families; `-wm` / `-fast` / `-batch` / `:thinking` / `*-latest` skipped). No new OpenAI/Anthropic model announcements found for Dec 6–7.
+
+**Part 2** (report only; aggregator data, unverified):
+- No new coding/agent-model releases found for Dec 5–7. BenchLM's December list has only Cohere Transcribe 2 (Dec 7, speech) after Qwen4-35B-A3B (Dec 4) (https://benchlm.ai/model-updates/releases/december-2026). LLM Gateway lists Dec 5 "abliterated" community variants of Kimi K3.1 Pro / Amazon Ergo / DeepSeek V4.1 Flash, which are not vendor releases (https://llmgateway.io/timeline/2026).
+- Not logged before: Google Gemini 4 Live / Live Translate (Dec 2) are realtime voice models with no coding/agent scores (same BenchLM source). Not a candidate.
+- Terminal-Bench 4.1: no entries newer than Copilot Fusion (max) 71.2% (Nov 17, multi-model) and Opus 5.5 65.8% (single model) (https://snorkel.ai/leaderboard/terminal-bench/). No new DeepSWE 1.1 or SWE-bench re-scores found (https://www.datacamp.com/blog/deep-swe).
+- No candidate available in omp is clearly stronger than current modelRoles.
