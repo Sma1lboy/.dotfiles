@@ -529,3 +529,13 @@
 - Not logged before: Google Gemini 4 Live / Live Translate (Dec 2) are realtime voice models with no coding/agent scores (same BenchLM source). Not a candidate.
 - Terminal-Bench 4.1: no entries newer than Copilot Fusion (max) 71.2% (Nov 17, multi-model) and Opus 5.5 65.8% (single model) (https://snorkel.ai/leaderboard/terminal-bench/). No new DeepSWE 1.1 or SWE-bench re-scores found (https://www.datacamp.com/blog/deep-swe).
 - No candidate available in omp is clearly stronger than current modelRoles.
+
+## 2026-12-08
+**Part 1**: no change. pi-catalog 19.4.9 (patch version). All roles are already the newest in their family (fable-5-2, opus-5-5, sonnet-5-5, gpt-6.2-astra, gpt-6.2-sol, gpt-6-luna). No new same-family anthropic/openai-codex ids (no `gpt-6.3-*`, `gpt-7*` or newer claude ids anywhere in the package; mythos-5-2, haiku-5-5, gpt-6.1-terra are other families; `-wm` / `gpt-daybreak-*-latest` skipped). No new OpenAI/Anthropic model announcements found for Dec 7–8.
+
+**Part 2** (report only):
+- Terminal-Bench **4.1** (Snorkel) now has independent entries for two models we had only vendor figures for: GLM 5.4 at 44.2% ±3.4 (rank 21, max, Claude Code harness) and Amazon Ergo 1.0 at 33.9% ±3.8 (rank 29, max, mini-swe-agent) (https://snorkel.ai/leaderboard/terminal-bench/). Both are far below Opus 5.5 / Fable 5.2 at 65.8%. Not candidates.
+- Terminal-Bench 4.1 top of board unchanged: Copilot Fusion (max, multi-model) 71.2%; Opus 5.5 65.8%; Fable 5.2 65.8%; Gemini 4 Carbon 64.5%; Sonnet 5.5 63.9%; GPT-6.2 Astra 62.1%; GPT-6.2 Sol 61.5% (same source).
+- No new coding/agent-model releases found for Dec 7–8. BenchLM adds Subquadratic SubQ Snap 1.3 (Dec 7), a decision/classification model with no coding/agent scores (https://benchlm.ai/model-updates/releases/december-2026). Not a candidate.
+- No new DeepSWE 1.1 or SWE-bench re-scores found (https://www.datacamp.com/blog/deep-swe, https://labs.scale.com/leaderboard/swe_bench_pro_public).
+- No candidate available in omp is clearly stronger than current modelRoles.
