@@ -539,3 +539,13 @@
 - No new coding/agent-model releases found for Dec 7–8. BenchLM adds Subquadratic SubQ Snap 1.3 (Dec 7), a decision/classification model with no coding/agent scores (https://benchlm.ai/model-updates/releases/december-2026). Not a candidate.
 - No new DeepSWE 1.1 or SWE-bench re-scores found (https://www.datacamp.com/blog/deep-swe, https://labs.scale.com/leaderboard/swe_bench_pro_public).
 - No candidate available in omp is clearly stronger than current modelRoles.
+
+## 2026-12-09
+**Part 1**: no change. pi-catalog 19.4.9 (same as yesterday). All roles are already the newest in their family (fable-5-2, opus-5-5, sonnet-5-5, gpt-6.2-astra, gpt-6.2-sol, gpt-6-luna). No new same-family anthropic/openai-codex ids (no `gpt-6.3-*`, `gpt-7*`, `claude-opus-5-6+` / `claude-fable-5-3+` anywhere in the package; mythos-5-2, haiku-5-5, gpt-6.1-terra are other families; `-wm` / `gpt-daybreak-*-latest` skipped). No new OpenAI/Anthropic model announcements found for Dec 8–9.
+
+**Part 2** (report only):
+- New releases Dec 7–8 per BenchLM (https://benchlm.ai/model-updates/releases/december-2026): InclusionAI Ling 3.2 Flash (Dec 7, 1M ctx; only an aggregate index 32.7, no SWE-bench/TB score; https://www.siliconreport.com/benchmarks/models/ling-3-2-flash), Meta Muse Ember 1.1 (Dec 8; small-tier model, Meta compares it against Haiku 5.5 / GPT-6 Luna; no version-matched 1.1 coding scores found; Muse Ember (Max) AA Intelligence Index 36, https://artificialanalysis.ai/models/releases/muse-ember), plus non-coding releases (Google Nano Banana 3 image, Qwen-Audio-3.1). None are candidates.
+- Terminal-Bench **4.1** (Snorkel) top of board unchanged: Copilot Fusion (max, multi-model) 71.2%; Opus 5.5 65.8%; Fable 5.2 65.8%; Gemini 4 Carbon 64.5%; Sonnet 5.5 63.9%; GPT-6.2 Astra 62.1%; GPT-6.2 Sol 61.5%; Gemini 4 Neon 61.2% (https://snorkel.ai/leaderboard/terminal-bench/). No new December entries besides GLM 5.4 / Ergo 1.0 (already logged).
+- BenchLM December rankings frozen Dec 2: Fable 5.2 #1 overall (93.2) (https://benchlm.ai/monthly-rankings/2026-12).
+- No new DeepSWE 1.1 or SWE-bench re-scores found.
+- No candidate available in omp is clearly stronger than current modelRoles.
