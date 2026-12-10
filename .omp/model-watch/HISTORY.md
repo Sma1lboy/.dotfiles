@@ -549,3 +549,13 @@
 - BenchLM December rankings frozen Dec 2: Fable 5.2 #1 overall (93.2) (https://benchlm.ai/monthly-rankings/2026-12).
 - No new DeepSWE 1.1 or SWE-bench re-scores found.
 - No candidate available in omp is clearly stronger than current modelRoles.
+
+## 2026-12-10
+**Part 1**: no change. pi-catalog 19.4.11 (patch version). All roles are already the newest in their family (fable-5-2, opus-5-5, sonnet-5-5, gpt-6.2-astra, gpt-6.2-sol, gpt-6-luna). No new same-family anthropic/openai-codex ids (no `gpt-6.3-*`, `gpt-7*`, `claude-opus-5-6+` / `claude-fable-5-3+` / `claude-sonnet-5-6+` anywhere in the package; mythos-5-2, haiku-5-5, gpt-6.1-terra are other families; `-wm` / `-pro` / `-fast` / `gpt-daybreak-*-latest` skipped). No new OpenAI/Anthropic model announcements found for Dec 9–10.
+
+**Part 2** (report only):
+- Terminal-Bench **4.1** (Snorkel) has a new independent entry: Meta Muse Ember 1.1 at 47.3% ±3.6 (rank 18, Muse Code agent, Dec 7) (https://snorkel.ai/leaderboard/terminal-bench/). Small-tier model, far below Opus 5.5 / Fable 5.2 at 65.8%. Not a candidate.
+- Terminal-Bench 4.1 top of board unchanged: Copilot Fusion (multi-model) 71.2%; Opus 5.5 65.8%; Fable 5.2 65.8%; Gemini 4 Carbon 64.5%; Sonnet 5.5 63.9%; GPT-6.2 Astra 62.1%; GPT-6.2 Sol 61.5% (same source).
+- New releases Dec 8–9 per BenchLM (https://benchlm.ai/model-updates/releases/december-2026): InternLM Sage Evolve 35B, Nex N3-266B-Base, Nanbeige4.3-3B, Familiar-1 (Dec 8); Midjourney V9, Ideogram 4.6, SkyAudio-V1 (Dec 9, media). None have SWE-bench, Terminal-Bench or DeepSWE scores. None are candidates.
+- No new DeepSWE 1.1 or SWE-bench re-scores found.
+- No candidate available in omp is clearly stronger than current modelRoles.
