@@ -559,3 +559,12 @@
 - New releases Dec 8–9 per BenchLM (https://benchlm.ai/model-updates/releases/december-2026): InternLM Sage Evolve 35B, Nex N3-266B-Base, Nanbeige4.3-3B, Familiar-1 (Dec 8); Midjourney V9, Ideogram 4.6, SkyAudio-V1 (Dec 9, media). None have SWE-bench, Terminal-Bench or DeepSWE scores. None are candidates.
 - No new DeepSWE 1.1 or SWE-bench re-scores found.
 - No candidate available in omp is clearly stronger than current modelRoles.
+
+## 2026-12-11
+**Part 1**: no change. pi-catalog 19.5.0 (minor version). All roles are already the newest in their family (fable-5-2, opus-5-5, sonnet-5-5, gpt-6.2-astra, gpt-6.2-sol, gpt-6-luna). No new same-family anthropic/openai-codex ids (no `gpt-6.3-*`, `gpt-7*`, `claude-opus-5-6+` / `claude-fable-5-3+` / `claude-sonnet-5-6+`; `claude-opus-5-11` appears only as a CHANGELOG example, `claude-*-5-1m` are 1M-context variants of old ids; mythos-5-2, haiku-5-5, gpt-6.1-terra are other families; `-wm` / `gpt-daybreak-*-latest` skipped). No new OpenAI/Anthropic model announcements found for Dec 10–11.
+
+**Part 2** (report only):
+- New releases Dec 10–11 per BenchLM (https://benchlm.ai/model-updates/releases/december-2026): Grafana Labs Gavel-1 (Flash/Nano, open weights) and O11y-1 Flash, Zyphra ZAYA1.5-8B-Diffusion, Google Gemini Transcribe 1 / Transcribe Live 1, Tether QVAC TranscribePsy2, Kakao Kanana-2-o-1.3b. None have SWE-bench, Terminal-Bench or DeepSWE scores. None are candidates.
+- Terminal-Bench **4.1** (Snorkel) unchanged: Copilot Fusion (multi-model) 71.2%; Opus 5.5 65.8%; Fable 5.2 65.8%; Gemini 4 Carbon 64.5%; Sonnet 5.5 63.9%; GPT-6.2 Astra 62.1%; GPT-6.2 Sol 61.5%. Only December entries are still Muse Ember 1.1 47.3%, GLM 5.4 44.2%, Ergo 1.0 33.9% (https://snorkel.ai/leaderboard/terminal-bench/).
+- No new DeepSWE 1.1 or SWE-bench Pro re-scores found (https://www.datacamp.com/blog/deep-swe, https://labs.scale.com/leaderboard/swe_bench_pro_public).
+- No candidate available in omp is clearly stronger than current modelRoles.
