@@ -578,3 +578,13 @@
 - Terminal-Bench **4.1** (Snorkel) unchanged: Copilot Fusion (multi-model) 71.2%; Opus 5.5 65.8%; Fable 5.2 65.8%; Gemini 4 Carbon 64.5%; Sonnet 5.5 63.9%; GPT-6.2 Astra 62.1% (https://snorkel.ai/leaderboard/terminal-bench/).
 - Other Dec 11 releases (Cloudflare Clef 2, Kakao Kanana-2-o-1.3b) have no coding/agent scores (https://benchlm.ai/model-updates/releases/december-2026). No new DeepSWE 1.1 or SWE-bench re-scores found.
 - Candidate: GPT-6.3 Astra is a same-family upgrade for `plan`, so Part 1 will apply it automatically once omp's catalog has it. The vendor figures put it roughly level with or slightly above Fable 5.2 / Opus 5.5 on TB 4.1, but the independent figure is lower. No cross-family role change suggested.
+
+## 2026-12-13
+**Part 1**: **`plan`: `openai-codex/gpt-6.2-astra` → `openai-codex/gpt-6.3-astra`.** pi-catalog 19.6.0 (minor version, published Dec 13 02:27 UTC) adds `gpt-6.3-astra` to openai-codex (models.json + openai-codex.kdl; `-wm` / `-fast` variants skipped). All other roles are already the newest in their family (fable-5-2, opus-5-5, sonnet-5-5, gpt-6.2-sol, gpt-6-luna). No new anthropic ids (no `claude-opus-5-6+` / `claude-fable-5-3+` / `claude-sonnet-5-6+`). No new Anthropic announcement found for Dec 12–13.
+
+**Part 2** (report only):
+- GPT-6.3 Astra, Artificial Analysis (independent, Intelligence Index v5.0.2) (https://artificialanalysis.ai/models/gpt-6-3-astra): Intelligence Index 64 (max), #2 of 111. Persistent variant: Terminal-Bench 4.1 63.6%, Terminal-Bench-Science 0.1 79.0%, AutomationBench-AA 74.8%, FrontierCode-AA 2.0 48.1%. Unchanged since yesterday.
+- Terminal-Bench **4.1** (Snorkel) unchanged, and GPT-6.3 Astra is not on it yet: Copilot Fusion (multi-model) 71.2%; Opus 5.5 65.8%; Fable 5.2 65.8%; Gemini 4 Carbon 64.5%; Sonnet 5.5 63.9%; GPT-6.2 Astra 62.1%; GPT-6.2 Sol 61.5% (https://snorkel.ai/leaderboard/terminal-bench/).
+- No new releases on Dec 12–13 per BenchLM. The last entries are from Dec 11: GPT-6.3 Astra, Cloudflare Clef 2, Kakao Kanana-2-o-1.3b (https://benchlm.ai/model-updates/releases/december-2026).
+- No new DeepSWE 1.1 or SWE-bench Pro re-scores found, and GPT-6.3 Astra has no DeepSWE score yet (https://www.developersdigest.tech/models/best-for/coding).
+- No cross-family candidate is clearly stronger than current modelRoles.
