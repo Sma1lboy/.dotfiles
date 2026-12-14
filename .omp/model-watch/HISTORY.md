@@ -588,3 +588,13 @@
 - No new releases on Dec 12–13 per BenchLM. The last entries are from Dec 11: GPT-6.3 Astra, Cloudflare Clef 2, Kakao Kanana-2-o-1.3b (https://benchlm.ai/model-updates/releases/december-2026).
 - No new DeepSWE 1.1 or SWE-bench Pro re-scores found, and GPT-6.3 Astra has no DeepSWE score yet (https://www.developersdigest.tech/models/best-for/coding).
 - No cross-family candidate is clearly stronger than current modelRoles.
+
+## 2026-12-14
+**Part 1**: no change. pi-catalog 19.6.1 (patch version, published Dec 14 07:18 UTC). All roles are already the newest in their family (fable-5-2, opus-5-5, sonnet-5-5, gpt-6.3-astra, gpt-6.2-sol, gpt-6-luna). No new same-family anthropic/openai-codex ids (no `gpt-6.3-sol` / `gpt-6.3-luna` / `gpt-7*`, no `claude-opus-5-6+` / `claude-fable-5-3+` / `claude-sonnet-5-6+`; mythos-5-2, haiku-5-5, gpt-6.1-terra are other families; `-wm` / `-fast` / `gpt-daybreak-*-latest` skipped). No new Anthropic/OpenAI model announcements found for Dec 13–14 (https://www.anthropic.com/news).
+
+**Part 2** (report only):
+- Terminal-Bench **4.1** (Snorkel) now lists **GPT-6.3 Astra at 68.2% ±2.1 (rank 2, Codex, max)**, ahead of Opus 5.5 / Fable 5.2 at 65.8%. Only Copilot Fusion (multi-model) at 71.2% is higher (https://snorkel.ai/leaderboard/terminal-bench/). This is above OpenAI's own 67.3%, while Artificial Analysis still has 63.6% (persistent setting) (https://artificialanalysis.ai/models/gpt-6-3-astra). The `plan` role is already on it.
+- **DeepSeek V4.1 Flash 1214** (Dec 14, API alias `deepseek-flash`; omp's catalog has the `deepseek-flash` alias) (https://api-docs.deepseek.com/updates). Vendor figures, Claude Code harness: Terminal-Bench 4.1 61.1, OSWorld V2.1 83.3, Terminal-Bench-Science 0.1 46.5. That is below Opus 5.5 / Fable 5.2 / GPT-6.3 Astra on TB 4.1, with no independent scores yet. It adds parallel tool calls and is cheap, but it is not a candidate.
+- Other entries on the Terminal-Bench 4.1 top of board are unchanged: Gemini 4 Carbon 64.5%; Sonnet 5.5 63.9%; GPT-6.2 Astra 62.1%; GPT-6.2 Sol 61.5% (same source).
+- BenchLM lists no other releases for Dec 12–14 (https://benchlm.ai/model-updates/releases/december-2026). No new DeepSWE 1.1 or SWE-bench Pro re-scores found.
+- No cross-family candidate is clearly stronger than current modelRoles.
