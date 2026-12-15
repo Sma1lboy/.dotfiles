@@ -598,3 +598,13 @@
 - Other entries on the Terminal-Bench 4.1 top of board are unchanged: Gemini 4 Carbon 64.5%; Sonnet 5.5 63.9%; GPT-6.2 Astra 62.1%; GPT-6.2 Sol 61.5% (same source).
 - BenchLM lists no other releases for Dec 12–14 (https://benchlm.ai/model-updates/releases/december-2026). No new DeepSWE 1.1 or SWE-bench Pro re-scores found.
 - No cross-family candidate is clearly stronger than current modelRoles.
+
+## 2026-12-15
+**Part 1**: no change. pi-catalog 19.6.1 (no new version since Dec 14 07:18 UTC). All roles are already the newest in their family (fable-5-2, opus-5-5, sonnet-5-5, gpt-6.3-astra, gpt-6.2-sol, gpt-6-luna). No new same-family anthropic/openai-codex ids (no `gpt-6.3-sol` / `gpt-6.3-luna` / `gpt-7*`, no `claude-opus-5-6+` / `claude-fable-5-3+` / `claude-sonnet-5-6+`). Anthropic newsroom has an untitled Dec 15 "Announcements" item, but there is no new model on its model list (latest: Fable 5.2 / Mythos 5.2, Nov 9) (https://www.anthropic.com/news). No new OpenAI model found for Dec 14–15 (still no GPT-6.3 Sol/Luna).
+
+**Part 2** (report only):
+- Terminal-Bench **4.1** (Snorkel) unchanged since yesterday: Copilot Fusion (multi-model) 71.2%; GPT-6.3 Astra 68.2% (Codex, rank 2); Opus 5.5 65.8%; Fable 5.2 65.8%; Gemini 4 Carbon 64.5%; Sonnet 5.5 63.9%; GPT-6.2 Astra 62.1%; GPT-6.2 Sol 61.5%. No new December entries (https://snorkel.ai/leaderboard/terminal-bench/).
+- BenchLM lists no releases for Dec 13 or 15. The only one is DeepSeek V4.1 Flash 1214 (Dec 14) (https://benchlm.ai/model-updates/releases/december-2026). It still has no independent TB 4.1 / SWE-bench / DeepSWE score; the vendor TB 4.1 figure of 61.1 is as logged yesterday. Not a candidate.
+- No new DeepSWE 1.1 or SWE-bench Pro re-scores found.
+- Other Anthropic news (product, not a model): Claude Duet agent on Opus 5.5 (Dec 11) (https://en.sedaily.com/business/2026/12/11/anthropic-joins-ai-agent-race-with-launch-of-claude-duet).
+- No cross-family candidate is clearly stronger than current modelRoles.
