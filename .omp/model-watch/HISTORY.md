@@ -608,3 +608,13 @@
 - No new DeepSWE 1.1 or SWE-bench Pro re-scores found.
 - Other Anthropic news (product, not a model): Claude Duet agent on Opus 5.5 (Dec 11) (https://en.sedaily.com/business/2026/12/11/anthropic-joins-ai-agent-race-with-launch-of-claude-duet).
 - No cross-family candidate is clearly stronger than current modelRoles.
+
+## 2026-12-16
+**Part 1**: no change. pi-catalog 19.7.0 (minor version, published Dec 15 20:39 UTC). All roles are already the newest in their family (fable-5-2, opus-5-5, sonnet-5-5, gpt-6.3-astra, gpt-6.2-sol, gpt-6-luna). No new same-family anthropic/openai-codex ids (no `gpt-6.3-sol` / `gpt-6.3-luna` / `gpt-7*`, no `claude-opus-5-6+` / `claude-fable-5-3+` / `claude-sonnet-5-6+`; `claude-opus-5-11` is still only a CHANGELOG example; `-wm` / `-fast` / `-1m` / `-healthcare` / `gpt-daybreak-*-latest` skipped). The Anthropic newsroom has no new model: its Dec 15–16 items are a policy post, a threat-intel post and an Arm hardware post. The latest models are still Fable 5.2 / Mythos 5.2 (Nov 9) (https://www.anthropic.com/news). No new OpenAI model found (still no GPT-6.3 Sol/Luna).
+
+**Part 2** (report only):
+- Vals.ai Terminal-Bench **4.1** (Mini-SWE-agent harness, updated Dec 14) has **GPT-6.3 Astra 1st at 71.72%**. Then Fable 5.2 66.16%, GPT-6.2 Astra 65.66%, Gemini 4 Carbon 64.14%, **Kimi K3.1 Pro 64.14%**, Gemini 4 Neon 63.64%, Sonnet 5.5 63.64%, Opus 5.5 62.12%, GPT-6.2 Sol 58.08% (https://www.vals.ai/benchmarks/terminal-bench-4-1). This is a different harness from Snorkel's, so the two boards' scores aren't comparable. Kimi K3.1 Pro is level with Gemini 4 Carbon but below Fable 5.2 / GPT-6.3 Astra, so it is not a candidate.
+- Snorkel Terminal-Bench **4.1** is unchanged and has no Dec 14–16 entries: Copilot Fusion 71.2%; GPT-6.3 Astra 68.2%; Opus 5.5 65.8%; Fable 5.2 65.8%; Gemini 4 Carbon 64.5%; Sonnet 5.5 63.9% (https://snorkel.ai/leaderboard/terminal-bench/).
+- BenchLM lists no releases for Dec 15–16. The last entry is DeepSeek V4.1 Flash 1214 (Dec 14), still without independent coding/agent scores (https://benchlm.ai/model-updates/releases/december-2026).
+- No new DeepSWE 1.1 or SWE-bench Pro re-scores found.
+- No cross-family candidate is clearly stronger than current modelRoles. GPT-6.3 Astra (already the `plan` model) now leads on both TB 4.1 boards.
