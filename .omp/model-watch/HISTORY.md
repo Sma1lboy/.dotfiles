@@ -618,3 +618,14 @@
 - BenchLM lists no releases for Dec 15–16. The last entry is DeepSeek V4.1 Flash 1214 (Dec 14), still without independent coding/agent scores (https://benchlm.ai/model-updates/releases/december-2026).
 - No new DeepSWE 1.1 or SWE-bench Pro re-scores found.
 - No cross-family candidate is clearly stronger than current modelRoles. GPT-6.3 Astra (already the `plan` model) now leads on both TB 4.1 boards.
+
+## 2026-12-17
+**Part 1**: no change. pi-catalog 19.7.1 (patch version, published Dec 17 05:37 UTC; the only addition is Xiaomi MiMo TTS). The `models.json` format changed (it now has a compressed `providers` list), so this run scanned every id in the file plus the anthropic/openai-codex `.kdl` files. All roles are already the newest in their family (fable-5-2, opus-5-5, sonnet-5-5, gpt-6.3-astra, gpt-6.2-sol, gpt-6-luna). No new same-family ids (no `gpt-6.3-sol` / `gpt-6.3-luna` / `gpt-7*`, no `claude-opus-5-6+` / `claude-fable-5-3+` / `claude-sonnet-5-6+`). The Anthropic newsroom has no new model: its latest item is the Arm hardware post (Dec 16), and the newest models are still Fable 5.2 / Mythos 5.2 (Nov 9) (https://www.anthropic.com/news). No new OpenAI model found (still no GPT-6.3 Sol/Luna).
+
+**Part 2** (report only):
+- **Google Gemini Titanium** (Dec 16) is a cybersecurity model. Access is restricted to vetted partners through Fairwind Beacon and it is not generally available, so it is not in omp. Vendor figures: SEC-bench Pro 92.2% (Gemini 4 Neon 90.5%). It has no SWE-bench, Terminal-Bench or DeepSWE scores (https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html, https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/). Not a candidate.
+- Google Gemini Decision 2 (Dec 15) has no coding or agent scores (https://benchlm.ai/model-updates/releases/december-2026).
+- Snorkel Terminal-Bench **4.1** is unchanged and has no Dec 15–17 entries: Copilot Fusion 71.2%; GPT-6.3 Astra 68.2%; Opus 5.5 65.8%; Fable 5.2 65.8%; Gemini 4 Carbon 64.5%; Sonnet 5.5 63.9%; GPT-6.2 Astra 62.1% (https://snorkel.ai/leaderboard/terminal-bench/).
+- Vals.ai Terminal-Bench **4.1** (Mini-SWE-agent) is unchanged, last updated Dec 14: GPT-6.3 Astra 71.72%; Fable 5.2 66.16%; GPT-6.2 Astra 65.66%; Gemini 4 Carbon / Kimi K3.1 Pro 64.14% (https://www.vals.ai/benchmarks/terminal-bench-4-1).
+- No new DeepSWE 1.1 or SWE-bench Pro re-scores found.
+- No cross-family candidate is clearly stronger than current modelRoles.
