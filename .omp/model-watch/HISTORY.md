@@ -629,3 +629,13 @@
 - Vals.ai Terminal-Bench **4.1** (Mini-SWE-agent) is unchanged, last updated Dec 14: GPT-6.3 Astra 71.72%; Fable 5.2 66.16%; GPT-6.2 Astra 65.66%; Gemini 4 Carbon / Kimi K3.1 Pro 64.14% (https://www.vals.ai/benchmarks/terminal-bench-4-1).
 - No new DeepSWE 1.1 or SWE-bench Pro re-scores found.
 - No cross-family candidate is clearly stronger than current modelRoles.
+
+## 2026-12-18
+**Part 1**: no change. pi-catalog 19.8.2 (19.8.0 / 19.8.1 / 19.8.2 all published Dec 18 UTC). These releases add the omp pass (`stencil`) provider, jev-1.16 judge models and compat fixes. They add no new same-family anthropic/openai-codex ids. All roles are already the newest in their family (fable-5-2, opus-5-5, sonnet-5-5, gpt-6.3-astra, gpt-6.2-sol, gpt-6-luna). There is still no `gpt-6.3-sol` / `gpt-6.3-luna` / `gpt-7*`, and no `claude-opus-5-6+` / `claude-fable-5-3+` / `claude-sonnet-5-6+`. The Anthropic newsroom has no new model: its Dec 17 item is "Introducing Claude Conjectures", a research catalog and grant program. The latest models are still Fable 5.2 / Mythos 5.2 (Nov 9) (https://www.anthropic.com/news). No new OpenAI model was found (still no GPT-6.3 Sol/Luna).
+
+**Part 2** (report only):
+- Snorkel Terminal-Bench **4.1** is unchanged and has no Dec 15–18 entries: Copilot Fusion 71.2%; GPT-6.3 Astra 68.2%; Opus 5.5 65.8%; Fable 5.2 65.8%; Gemini 4 Carbon 64.5%; Sonnet 5.5 63.9%; GPT-6.2 Astra 62.1%; GPT-6.2 Sol 61.5% (https://snorkel.ai/leaderboard/terminal-bench/).
+- Vals.ai Terminal-Bench **4.1** (Mini-SWE-agent) was refreshed Dec 17, and the top 9 is unchanged: GPT-6.3 Astra 71.72%; Fable 5.2 66.16%; GPT-6.2 Astra 65.66%; Gemini 4 Carbon / Kimi K3.1 Pro 64.14%; Opus 5.5 62.12%. "Wonder Full" is #10 at 56.57%, so it is not a candidate (https://www.vals.ai/benchmarks/terminal-bench-4-1).
+- BenchLM lists no releases for Dec 17–18. The last entry is Gemini Titanium (Dec 16, cyber, restricted) (https://benchlm.ai/model-updates/releases/december-2026).
+- No new DeepSWE 1.1 or SWE-bench Pro re-scores were found.
+- No cross-family candidate is clearly stronger than the current modelRoles.
