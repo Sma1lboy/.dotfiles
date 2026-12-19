@@ -639,3 +639,14 @@
 - BenchLM lists no releases for Dec 17–18. The last entry is Gemini Titanium (Dec 16, cyber, restricted) (https://benchlm.ai/model-updates/releases/december-2026).
 - No new DeepSWE 1.1 or SWE-bench Pro re-scores were found.
 - No cross-family candidate is clearly stronger than the current modelRoles.
+
+## 2026-12-19
+**Part 1**: no change. pi-catalog is at 19.8.4 (19.8.3 published Dec 19 05:07 UTC and 19.8.4 at 07:26 UTC). These releases add no same-family anthropic or openai-codex ids. Every role is already on the newest model in its family (fable-5-2, opus-5-5, sonnet-5-5, gpt-6.3-astra, gpt-6.2-sol, gpt-6-luna). The catalog still has no `gpt-6.3-sol` / `gpt-6.3-luna` / `gpt-7*`, and no `claude-opus-5-6+` / `claude-fable-5-3+` / `claude-sonnet-5-6+`. The Anthropic newsroom has no new model. Its Dec 18 post, "Expanding our safeguards on AI research", mentions safeguards for the **next Opus model**, which suggests a new Opus is coming. The latest released models are still Fable 5.2 / Mythos 5.2 (Nov 9) (https://www.anthropic.com/news). I found no new OpenAI coding model. GPT-Live-1.2 (Dec 18) is a realtime/voice model, not a coding model.
+
+**Part 2** (report only):
+- **Mistral 5 Flash / Nano** (Dec 17, open-weight preview). Artificial Analysis now ranks it the top open-weights model from outside China. It scores Terminal-Bench **4.1** 44.4% (max) and Terminal-Bench-Science 0.1 22.9% (https://artificialanalysis.ai/models/mistral-5-0-flash, https://artificialanalysis.ai/articles/mistral-5-flash-and-nano). It has no SWE-bench score. It is well below the current roles, so it is not a candidate.
+- BenchLM lists these releases for Dec 16–18, none with coding or agent scores: Gemini Helium (Google), INTELLECT-4 (Prime Intellect), GPT-Live-1.2 (OpenAI), Muse Glimmer 1.5 30B (Meta), and Mistral 5 Flash/Nano (https://benchlm.ai/model-updates/releases/december-2026). I could not find any independent SWE-bench or Terminal-Bench scores for INTELLECT-4.
+- Snorkel Terminal-Bench **4.1** is unchanged and has no Dec 17–19 entries. Top scores: Copilot Fusion 71.2%; GPT-6.3 Astra 68.2%; Opus 5.5 65.8%; Fable 5.2 65.8%; Gemini 4 Carbon 64.5%; Sonnet 5.5 63.9% (https://snorkel.ai/leaderboard/terminal-bench/).
+- Vals.ai Terminal-Bench **4.1** (Mini-SWE-agent harness) is unchanged since its Dec 17 update. Top scores: GPT-6.3 Astra 71.72%; Fable 5.2 66.16%; GPT-6.2 Astra 65.66%; Gemini 4 Carbon / Kimi K3.1 Pro 64.14% (https://www.vals.ai/benchmarks/terminal-bench-4-1).
+- I found no new DeepSWE 1.1 or SWE-bench Pro re-scores.
+- No cross-family candidate is clearly stronger than the current modelRoles.
