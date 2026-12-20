@@ -650,3 +650,13 @@
 - Vals.ai Terminal-Bench **4.1** (Mini-SWE-agent harness) is unchanged since its Dec 17 update. Top scores: GPT-6.3 Astra 71.72%; Fable 5.2 66.16%; GPT-6.2 Astra 65.66%; Gemini 4 Carbon / Kimi K3.1 Pro 64.14% (https://www.vals.ai/benchmarks/terminal-bench-4-1).
 - I found no new DeepSWE 1.1 or SWE-bench Pro re-scores.
 - No cross-family candidate is clearly stronger than the current modelRoles.
+
+## 2026-12-20
+**Part 1**: no change. pi-catalog 19.8.6 (published Dec 20 03:54 UTC). It adds no same-family anthropic or openai-codex ids. Every role is already on the newest model in its family (fable-5-2, opus-5-5, sonnet-5-5, gpt-6.3-astra, gpt-6.2-sol, gpt-6-luna). The catalog still has no `gpt-6.3-sol` / `gpt-6.3-luna` / `gpt-7*`, and no `claude-opus-5-6+` / `claude-fable-5-3+` / `claude-sonnet-5-6+`. The Anthropic newsroom has no new model. Its Dec 20 item is an untitled Science post. The Dec 18 safeguards post about the **next Opus model** is still the only signal of an upcoming release. The latest released models are still Fable 5.2 / Mythos 5.2 (Nov 9) (https://www.anthropic.com/news). I found no new OpenAI model after GPT-6.3 Astra (Dec 11) and GPT-Live-1.2 (Dec 18, voice).
+
+**Part 2** (report only):
+- BenchLM lists no releases for Dec 19–20. The last entries are the four Dec 18 releases (Gemini Helium, Muse Glimmer 1.5 30B, GPT-Live-1.2, INTELLECT-4), none with coding or agent scores (https://benchlm.ai/model-updates/releases/december-2026).
+- Snorkel Terminal-Bench **4.1** is unchanged and has no Dec 15–20 entries. Top scores: Copilot Fusion 71.2%; GPT-6.3 Astra 68.2%; Opus 5.5 65.8%; Fable 5.2 65.8%; Gemini 4 Carbon 64.5%; Sonnet 5.5 63.9%; GPT-6.2 Astra 62.1% (https://snorkel.ai/leaderboard/terminal-bench/).
+- Vals.ai Terminal-Bench **4.1** (Mini-SWE-agent harness) is unchanged since its Dec 17 update. Top scores: GPT-6.3 Astra 71.72%; Fable 5.2 66.16%; GPT-6.2 Astra 65.66%; Gemini 4 Carbon / Kimi K3.1 Pro 64.14% (https://www.vals.ai/benchmarks/terminal-bench-4-1).
+- I found no new DeepSWE 1.1 or SWE-bench Pro re-scores.
+- No cross-family candidate is clearly stronger than the current modelRoles.
