@@ -670,3 +670,24 @@
 - Vals.ai Terminal-Bench **4.1** (Mini-SWE-agent harness) was refreshed Dec 20, and its top 10 is unchanged: GPT-6.3 Astra 71.72%; Fable 5.2 66.16%; GPT-6.2 Astra 65.66%; Gemini 4 Carbon / Kimi K3.1 Pro 64.14%; Sonnet 5.5 63.64%; Opus 5.5 62.12% (https://www.vals.ai/benchmarks/terminal-bench-4-1).
 - I found no new DeepSWE 1.1 or SWE-bench Pro re-scores.
 - No cross-family candidate is clearly stronger than the current modelRoles.
+
+## 2026-12-23
+(There is no 2026-12-22 entry on `main`; this one covers everything since 2026-12-21.)
+
+**Part 1**: changed. pi-catalog 19.8.12 (published Dec 23 16:44 UTC) has the new ids `claude-opus-5-6` and `claude-sonnet-5-6`, seeded in `anthropic.kdl` (1M context, 128k max output, $4/$20 and $2/$10 per M tokens, same prices as before). Anthropic released both on Dec 21 (https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6).
+- `default`, `consult`: `claude-opus-5-5` → `claude-opus-5-6`
+- `task`: `claude-sonnet-5-5` → `claude-sonnet-5-6`
+- Unchanged, already the newest in their family: `slow`/`advisor` fable-5-2, `plan` gpt-6.3-astra, `smol` gpt-6.2-sol, `tiny` gpt-6-luna. The catalog has no `gpt-6.3-sol`, no luna newer than `gpt-6-luna`, no `gpt-7*`, no GPT-Ada and no `claude-fable-5-3+`.
+- Behaviour notes from the launch post: thinking cannot be turned off on either model (requests that try return an error). Opus 5.6 redirects blocked LLM-pretraining-research requests to Opus 5.5. Sonnet 5.6 costs about 10% more at default effort in Claude Code.
+
+**Part 2** (report only):
+- **Claude Opus 5.6 / Sonnet 5.6** (Dec 21), Terminal-Bench **4.1**, three separate sources that should not be mixed:
+  - Snorkel: Opus 5.6 70.3% (#2), Sonnet 5.6 69.4% (#3); Copilot Fusion 71.2%, GPT-6.3 Astra 68.2%, Opus 5.5 / Fable 5.2 65.8%, Sonnet 5.5 63.9% (https://snorkel.ai/leaderboard/terminal-bench/).
+  - Vals.ai (Mini-SWE-agent, updated Dec 22): GPT-6.3 Astra 71.72%; Opus 5.6 67.17% (#2); Fable 5.2 66.16%; Sonnet 5.5 63.64%; Sonnet 5.6 62.63%; Opus 5.5 62.12% (https://www.vals.ai/benchmarks/terminal-bench-4-1).
+  - Vendor: Opus 5.6 73.0%; Opus 5.5 69.2%; Sonnet 5.5 68.8%; Fable 5.2 68.0%; Sonnet 5.6 67.9%; GPT-6.3 Astra 67.3% (https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6).
+  - Sonnet 5.6 is about 1 point below Sonnet 5.5 in the Vals.ai and vendor numbers, and 5.5 points above it on Snorkel.
+- Other vendor-reported scores from the same post: FrontierCode **2.0** Main, Opus 5.6 57.6%, Sonnet 5.6 52.1%, Fable 5.2 50.2%, Opus 5.5 47.3%, GPT-6.3 Astra 44.1%, Sonnet 5.5 42.2%. AutomationBench **1.5**, Gemini 4 Neon 71.0%, Opus 5.6 63.0%, Sonnet 5.6 50.0%, Fable 5.2 / GPT-6.3 Astra 45.0%, Sonnet 5.5 35.0%, Opus 5.5 27.0%.
+- **Kimi K3.2 Flash** (Moonshot, Dec 22), vendor-reported: Terminal-Bench **4.1** 60.6 (GPT-6.2 Sol 61.5, Opus 5.5 66.4 in the same table); OSWorld **v2.1** 82.1; SWE-Marathon **v1.2** 48.3 against GPT-6.2 Sol 69.2 (https://officechai.com/ai/kimi-k3-2-flash-benchmarks/). Reported price is $0.30/$1.20 per M tokens. Not stronger than the current roles on coding.
+- BenchLM also lists **GPT-6.2 Cyber** (OpenAI, Dec 21), with no scores on that page (https://benchlm.ai/model-updates/releases/december-2026). GPT-Ada is still limited to Voyager partners.
+- I found no DeepSWE 1.1 or SWE-bench Pro scores for Opus 5.6 or Sonnet 5.6. The Mercor DeepSWE leaderboard returned 403.
+- **Suggestion (not applied)**: consider `slow`/`advisor` fable-5-2 → `anthropic/claude-opus-5-6`. Opus 5.6 is ahead of Fable 5.2 on all three Terminal-Bench 4.1 sources (by 1.0 to 5.0 points) and on FrontierCode 2.0 and AutomationBench 1.5. This crosses families, so it needs a manual decision.
