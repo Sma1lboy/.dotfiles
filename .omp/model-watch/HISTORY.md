@@ -691,3 +691,18 @@
 - BenchLM also lists **GPT-6.2 Cyber** (OpenAI, Dec 21), with no scores on that page (https://benchlm.ai/model-updates/releases/december-2026). GPT-Ada is still limited to Voyager partners.
 - I found no DeepSWE 1.1 or SWE-bench Pro scores for Opus 5.6 or Sonnet 5.6. The Mercor DeepSWE leaderboard returned 403.
 - **Suggestion (not applied)**: consider `slow`/`advisor` fable-5-2 → `anthropic/claude-opus-5-6`. Opus 5.6 is ahead of Fable 5.2 on all three Terminal-Bench 4.1 sources (by 1.0 to 5.0 points) and on FrontierCode 2.0 and AutomationBench 1.5. This crosses families, so it needs a manual decision.
+
+## 2026-12-25
+(There is no 2026-12-24 entry on `main`; this one covers everything since 2026-12-23.)
+
+**Part 1**: no change. pi-catalog 19.8.14 (published Dec 24 05:05 UTC) adds no newer same-family anthropic or openai-codex ids. Every role is already on the newest model in its family (fable-5-2, opus-5-6, sonnet-5-6, gpt-6.3-astra, gpt-6.2-sol, gpt-6-luna). The catalog has no `gpt-6.3-sol`, no luna newer than `gpt-6-luna`, no `gpt-7*`, no GPT-Ada and no `claude-fable-5-3+`. I found no new Anthropic model after Dec 21 (https://www.anthropic.com/news; it shows an empty Dec 25 heading) and no new OpenAI model after GPT-Ada / GPT-6.2 Cyber on Dec 21 (https://openai.com/news/).
+- Note: the `models.json["<provider>"]` lookup in ROUTINE.md no longer works, because the file now uses a compressed format. This does: `jq -r --arg p anthropic '.providers[]|select(.[0]==$p)|.[2][][0]' models.json`. ROUTINE.md was not edited.
+
+**Part 2** (report only):
+- **DeepSeek V4.1 Flash 1214**, DeepSWE **v1.1**: 80.0% (#1) on the Fireworks index, ahead of GPT-6.3 Astra 77.8%, Gemini 4 Carbon 76.4%, GPT-6.1 Sol 69.3% and Opus 5.5 68.4%. Same harness for every model, avg@3, page dated Dec 16; not logged here before. Opus 5.6, Sonnet 5.6 and Fable 5.2 are not on it (https://fireworks.ai/specialized-intelligence-index/benchmarks/code-generation/deepswe-v1-1). Fireworks sells hosting for open-weight models, so it is not a neutral source. The vendor's own Terminal-Bench 4.1 figure is only 61.1 (released Dec 14, logged earlier). Worth watching as a cheap option, but one benchmark is not enough to suggest a role.
+- **Tencent Hy4.1 flash** (Dec 24) (https://benchlm.ai/model-updates/releases/december-2026). I found no official scores. A search summary of one community PR gives 10/15 on DeepSWE-mini and 9/14 on terminal-bench-mini; these are small subsets, not comparable with the full benchmarks, and I did not open the PR (https://github.com/Kagandi/microharness/pull/189). Not a candidate.
+- BenchLM also lists **Drex Max v2.5** (Nace.AI, Dec 24), a decision model line, with no coding scores on that page.
+- Snorkel Terminal-Bench **4.1** has no entries after Dec 21. Top scores: Copilot Fusion 71.2%; Opus 5.6 70.3%; Sonnet 5.6 69.4%; GPT-6.3 Astra 68.2%; Opus 5.5 / Fable 5.2 65.8% (https://snorkel.ai/leaderboard/terminal-bench/).
+- Vals.ai Terminal-Bench **4.1** is unchanged since Dec 22. Top scores: GPT-6.3 Astra 71.72%; Opus 5.6 67.17%; Fable 5.2 66.16% (https://www.vals.ai/benchmarks/terminal-bench-4-1).
+- Opus 5.6 and Sonnet 5.6 are still missing from the SWE-bench Pro list on BenchLM (all lab-reported; Fable 5.2 93%, Opus 5.5 89.9%, Sonnet 5.5 81.3%) (https://benchlm.ai/benchmarks/swe-bench-pro) and from DeepSWE 1.1 on llm-stats (https://llm-stats.com/benchmarks/deepswe-1.1).
+- The 2026-12-23 suggestion still stands and is not applied: consider `slow`/`advisor` fable-5-2 → `anthropic/claude-opus-5-6`. It crosses families, so it needs a manual decision. No new candidate today.
