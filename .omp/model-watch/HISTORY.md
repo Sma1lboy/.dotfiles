@@ -718,3 +718,21 @@
 - DeepSWE **1.1**: the llm-stats page is dated Dec 26. Its top entries are Muse Wonder Full 0.790, Muse Wonder 0.788 and Gemini 4 Argon 0.779, with Fable 5.2 at 0.743 and Opus 5.5 at 0.742. Opus 5.6 and Sonnet 5.6 are not among the 50 of 68 models I could see (https://llm-stats.com/benchmarks/deepswe-1.1). The Fireworks index is unchanged since Dec 16 and does not list them either (https://fireworks.ai/specialized-intelligence-index/benchmarks/code-generation/deepswe-v1-1).
 - SWE-bench Pro on BenchLM (all lab-reported) has the same top three, still without Opus 5.6 or Sonnet 5.6: Fable 5.2 93%, Opus 5.5 89.9%, Sonnet 5.5 81.3% (https://benchlm.ai/benchmarks/swe-bench-pro).
 - The 2026-12-23 suggestion still stands and is not applied: consider `slow`/`advisor` fable-5-2 → `anthropic/claude-opus-5-6`. It crosses families, so it needs a manual decision. No new candidate today.
+
+## 2026-12-27
+**Part 1**: no change. pi-catalog 19.8.15 (published Dec 27 16:28 UTC) adds no anthropic or openai-codex ids compared with 19.8.14. Every role is already on the newest model in its family (fable-5-2, opus-5-6, sonnet-5-6, gpt-6.3-astra, gpt-6.2-sol, gpt-6-luna). The catalog has no `gpt-6.3-sol`, no luna newer than `gpt-6-luna`, no `gpt-7*`, no GPT-Ada and no `claude-fable-5-3+`. I found no new Anthropic model after Dec 21 (https://www.anthropic.com/news) and no new OpenAI model after Dec 21 (https://openai.com/news/).
+
+**Part 2** (report only):
+- **SubQ Savant 1.5** (Subquadratic, Dec 21; missed by earlier entries). 4M context, $0.10/$0.50 per M tokens.
+  - Artificial Analysis, Terminal-Bench **4.1**: 47.0% on the model page (https://artificialanalysis.ai/models/releases/subq-savant-1-5). A secondary report gives 49.0% for the separate Coding Agent Index run in Claude Code, plus 73.7% on SWE-Atlas-QnA-AA (ahead of Muse Wonder Full at 69%) (https://magica.com/news/subquadratic-subq-savant-1-5-coding-agents).
+  - Coding Agent Index, vendor's comparison as of Dec 20, relayed by the same report: Savant 1.5 51.3, Haiku 5.5 29.6, GPT-6 Luna 25.9; below GPT-6.3 Astra, Sonnet 5.5 and Opus 5.5. Each model uses its own best agent software, so harnesses differ.
+  - Weak suggestion (not applied): possible `tiny` candidate in place of gpt-6-luna. It crosses vendors, the comparison is vendor-supplied, and the provider is not in `enabledProviders` (only `claude`). Catalog ids are listed under `opencode-zen`, among others.
+- No model dated after Ling 3.3 Flash (Dec 25) on BenchLM (https://benchlm.ai/model-updates/releases/december-2026).
+- **Tencent Hy4.1 flash** (Dec 24): the model card gives OSWorld **2.1** 74.9%, up 6.8 points from Hy4 flash (vendor-reported). It has no SWE-bench, Terminal-Bench or DeepSWE score (https://huggingface.co/tencent/Hy4.1-flash). Not a candidate.
+- **GLM-5.4**: weights are on Hugging Face (754B, license tagged "other", no benchmark scores on the card) (https://huggingface.co/zai-org/GLM-5.4). Not a candidate.
+- pi-catalog 19.8.15 adds gateway ids for Hy4.1 flash, Ling 3.3 Flash, Kimi K3.2 Flash and GLM-5.4. None is clearly stronger than the current roles.
+- Snorkel Terminal-Bench **4.1** has no entries after Dec 21. Top scores: Copilot Fusion 71.2%; Opus 5.6 70.3%; Sonnet 5.6 69.4%; GPT-6.3 Astra 68.2%; Opus 5.5 / Fable 5.2 65.8% (https://snorkel.ai/leaderboard/terminal-bench/).
+- Vals.ai Terminal-Bench **4.1** is unchanged since Dec 22. Top scores: GPT-6.3 Astra 71.72%; Opus 5.6 67.17%; Fable 5.2 66.16% (https://www.vals.ai/benchmarks/terminal-bench-4-1).
+- DeepSWE **1.1**: same leaders on llm-stats (page dated Dec 27): Muse Wonder Full 0.790, Muse Wonder 0.788, Gemini 4 Argon 0.779; Fable 5.2 0.743, Opus 5.5 0.742 (https://llm-stats.com/benchmarks/deepswe-1.1). The Fireworks index is unchanged since Dec 16 (https://fireworks.ai/specialized-intelligence-index/benchmarks/code-generation/deepswe-v1-1). Neither lists Opus 5.6 or Sonnet 5.6.
+- SWE-bench Pro on BenchLM (all self-reported) has the same top three, still without Opus 5.6 or Sonnet 5.6: Fable 5.2 93%, Opus 5.5 89.9%, Sonnet 5.5 81.3% (https://benchlm.ai/benchmarks/swe-bench-pro).
+- The 2026-12-23 suggestion still stands and is not applied: consider `slow`/`advisor` fable-5-2 → `anthropic/claude-opus-5-6`. It crosses families, so it needs a manual decision.
