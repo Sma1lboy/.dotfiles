@@ -753,3 +753,21 @@
 - DeepSWE **1.1** on llm-stats (page dated Dec 30, 69 models, none verified): same leaders, Muse Wonder Full 0.790, Muse Wonder 0.788, Gemini 4 Argon 0.779; Fable 5.2 0.743, Opus 5.5 0.742. Opus 5.6 and Sonnet 5.6 are not listed (https://llm-stats.com/benchmarks/deepswe-1.1).
 - SWE-bench Pro on BenchLM (page dated Dec 30, all self-reported) has the same top three, still without Opus 5.6 or Sonnet 5.6: Fable 5.2 93%, Opus 5.5 89.9%, Sonnet 5.5 81.3% (https://benchlm.ai/benchmarks/swe-bench-pro).
 - The 2026-12-23 suggestion still stands and is not applied: consider `slow`/`advisor` fable-5-2 → `anthropic/claude-opus-5-6`. It crosses families, so it needs a manual decision.
+
+## 2026-12-31
+**Part 1**: no change. pi-catalog 19.9.1 (published Dec 30 21:57 UTC) adds no anthropic or openai-codex ids compared with 19.9.0; its Anthropic change is only the 2x Fast mode price multiplier. Every role is already on the newest model in its family (fable-5-2, opus-5-6, sonnet-5-6, gpt-6.3-astra, gpt-6.2-sol, gpt-6-luna). The catalog has no `gpt-6.3-sol`, no luna newer than `gpt-6-luna`, no `gpt-7*`, no GPT-Ada and no `claude-fable-5-3+`. I found no new Anthropic model after Dec 21 (https://www.anthropic.com/news; it shows a Dec 31 heading whose title did not render) and no new OpenAI model after Dec 21 (https://openai.com/news/).
+
+**Part 2** (report only):
+- **Agnes 3.1 Pro / 3.1 Flash** (Agnes AI, Dec 31, open weights; Flash is Apache 2.0). Agnes scores are the vendor's internal evaluations; competitor scores on the cards are copied from other sources, with different harnesses.
+  - Pro (https://huggingface.co/Agnes-AI/Agnes-3.1-Pro): DeepSWE **1.1** 79.6 (card lists Opus 5.5 at 74.2); Terminal-Bench **4.1** 50.8, last of the six models on the card (GPT-6.3 Astra 66.2, Opus 5.5 66.4).
+  - Flash (https://huggingface.co/Agnes-AI/Agnes-3.1-Flash): DeepSWE **1.1** 73.45 vs GPT-6 Luna 66.6; Terminal-Bench **4.1** 27.87 vs GPT-6 Luna 12.6; but τ³-Banking 28.9 vs GPT-6 Luna 40.2.
+  - Neither id is in pi-catalog 19.9.1. Not candidates now; Flash is worth rechecking for `tiny` if it reaches the catalog and gets independent scores.
+- **China Telecom Xing4.1-Flash** (Dec 30, Apache 2.0, about 285B total / 17B active, 1M context): BenchLM has no scores for it (https://benchlm.ai/models/xing4.1-flash). Not a candidate.
+- Also new on BenchLM for Dec 30: Qwen-Audio-4 (Live/TTS/ASR) and LLaDA 3.0 Air Preview; I did not look for scores for these (https://benchlm.ai/model-updates/releases/december-2026).
+- Fireworks DeepSWE **v1.1** (page dated Dec 30): same leaders. DeepSeek V4.1 Flash 1214 80.0% ($0.16/task), GPT-6.3 Astra 77.8% ($6.98), Gemini 4 Carbon 76.4% ($7.90), Sonnet 5.6 76.3% ($5.33); GPT-6 Luna 66.1% ($0.19). Opus 5.6 and Fable 5.2 are not among its 30 models (https://fireworks.ai/specialized-intelligence-index/benchmarks/code-generation/deepswe-v1-1).
+- DeepSWE **1.1** on llm-stats (page dated Dec 31, 69 models): same leaders, Muse Wonder Full 0.790, Muse Wonder 0.788, Gemini 4 Argon 0.779; Fable 5.2 0.743. Opus 5.6 and Sonnet 5.6 are not listed (https://llm-stats.com/benchmarks/deepswe-1.1).
+- Snorkel Terminal-Bench **4.1** has no entries after Dec 21. Top scores: Copilot Fusion 71.2%; Opus 5.6 70.3%; Sonnet 5.6 69.4%; GPT-6.3 Astra 68.2%; Opus 5.5 / Fable 5.2 65.8% (https://snorkel.ai/leaderboard/terminal-bench/).
+- Vals.ai Terminal-Bench **4.1** is unchanged since Dec 22. Top scores: GPT-6.3 Astra 71.72%; Opus 5.6 67.17%; Fable 5.2 66.16% (https://www.vals.ai/benchmarks/terminal-bench-4-1).
+- SWE-bench Pro on BenchLM (page dated Dec 31, all lab-reported) has the same top three, still without Opus 5.6 or Sonnet 5.6: Fable 5.2 93%, Opus 5.5 89.9%, Sonnet 5.5 81.3% (https://benchlm.ai/benchmarks/swe-bench-pro).
+- Earlier suggestions still stand and are not applied: `slow`/`advisor` fable-5-2 → `anthropic/claude-opus-5-6` (2026-12-23, crosses families), and trying DeepSeek V4.1 Flash 1214 for `tiny` (2026-12-30, weak, crosses vendors). Both need a manual decision.
+- Note for the next run: `models.json` is a packed format in 19.9.0 and 19.9.1, so ROUTINE.md's `models.json["anthropic"]` lookup fails. Ids are at `providers[i] = [providerId, _, [[modelId, ...], ...]]`.
